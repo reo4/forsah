@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الفرصة الذهبية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">الفرصة الذهبية</div>
+        <button class="menu-btn" id="menu-btn" aria-label="القائمة">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#hero">الرئيسية</a></li>
+            <li><a href="#about">من نحن</a></li>
+            <li><a href="#services">خدماتنا</a></li>
+            <li><a href="#products">المعدات</a></li>
+            <li><a href="#testimonials">آراء العملاء</a></li>
+            <li><a href="#contact-section">تواصل معنا</a></li>
+        </ul>
+    </nav>
+    <header id="hero" class="hero">
+        <div class="hero-content">
+            <h1>الفرصة الذهبية</h1>
+            <p>مصدر موثوق لمعدات البناء في المملكة العربية السعودية</p>
+            <a href="#contact-section" class="cta-btn">احصل على عرض الآن</a>
+        </div>
+    </header>
+    <section class="about" id="about">
+        <h2>من نحن</h2>
+        <div class="about-flex">
+            <div class="about-text">
+                <p>نحن مورد رائد لمعدات البناء في المملكة العربية السعودية، نقدم منتجات عالية الجودة وخدمة عملاء متميزة لشركات المقاولات والبناء في جميع أنحاء المملكة.</p>
+                <ul>
+                    <li>خبرة أكثر من 10 سنوات في السوق</li>
+                    <li>شراكات مع أفضل العلامات التجارية العالمية</li>
+                    <li>دعم فني واستشاري متواصل</li>
+                </ul>
+            </div>
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="فريق العمل">
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h2>خدماتنا</h2>
+        <div class="services-cards">
+            <div class="service-card">
+                <span class="service-icon">🛠️</span>
+                <h3>بيع وتأجير المعدات</h3>
+                <p>نوفر مجموعة واسعة من معدات البناء للبيع أو للإيجار حسب احتياجاتك.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">🔧</span>
+                <h3>الصيانة والدعم الفني</h3>
+                <p>فريقنا يقدم خدمات الصيانة والدعم الفني لضمان استمرارية عمل المعدات.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">🚚</span>
+                <h3>توصيل للموقع</h3>
+                <p>خدمة توصيل سريعة وآمنة لجميع المعدات إلى موقع المشروع.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">💡</span>
+                <h3>استشارات المشاريع</h3>
+                <p>استشارات متخصصة لمساعدتك في اختيار المعدات الأنسب لمشروعك.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-choose" id="why">
+        <h2>لماذا نحن؟</h2>
+        <div class="features">
+            <div class="feature"><span>✅</span> مجموعة واسعة من المعدات</div>
+            <div class="feature"><span>💰</span> أسعار تنافسية</div>
+            <div class="feature"><span>⚡</span> توصيل سريع</div>
+            <div class="feature"><span>👨‍🔧</span> دعم فني متخصص</div>
+        </div>
+    </section>
+    <section class="products" id="products">
+        <h2>معدات مميزة</h2>
+        <div class="product-list">
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="حفار">
+                </div>
+                <div class="product-info">
+                    <h3>حفار</h3>
+                    <p>حفارات عالية الأداء لجميع احتياجات البناء.</p>
+                    <button onclick="showContact('حفار')">تواصل معنا</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=400&q=80" alt="خلاطة خرسانة">
+                </div>
+                <div class="product-info">
+                    <h3>خلاطة خرسانة</h3>
+                    <p>خلاطات خرسانة موثوقة للبناء السريع والفعال.</p>
+                    <button onclick="showContact('خلاطة خرسانة')">تواصل معنا</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="سقالات">
+                </div>
+                <div class="product-info">
+                    <h3>سقالات</h3>
+                    <p>سقالات آمنة ومتينة لكل مشروع.</p>
+                    <button onclick="showContact('سقالات')">تواصل معنا</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="testimonials" id="testimonials">
+        <h2>آراء العملاء</h2>
+        <div class="testimonial-list">
+            <div class="testimonial-card">
+                <div class="testimonial-icon">⭐</div>
+                <p>"خدمة ممتازة ومعدات عالية الجودة. أنصح الجميع!"</p>
+                <span>- خالد أ.، الرياض</span>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-icon">⭐</div>
+                <p>"توصيل سريع ودعم رائع. سهلوا علينا المشروع كثيراً."</p>
+                <span>- فاطمة س.، جدة</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="partners" id="partners">
+        <h2>شركاؤنا</h2>
+        <div class="partners-list">
+            <div class="partner-logo"><img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Bechtel_logo.svg" alt="Bechtel"></div>
+            <div class="partner-logo"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Saudi_Aramco_logo.svg" alt="Aramco"></div>
+            <div class="partner-logo"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Saudi_Binladin_Group_logo.svg" alt="Binladin Group"></div>
+        </div>
+    </section>
+
+    <section class="faq" id="faq">
+        <h2>الأسئلة الشائعة</h2>
+        <div class="faq-list">
+            <div class="faq-item">
+                <h3>كيف يمكنني طلب المعدات؟</h3>
+                <p>يمكنك الطلب عبر الموقع أو التواصل معنا مباشرة من خلال نموذج التواصل.</p>
+            </div>
+            <div class="faq-item">
+                <h3>هل تقدمون خدمة التوصيل لجميع مناطق المملكة؟</h3>
+                <p>نعم، نقدم خدمة التوصيل لجميع مناطق المملكة العربية السعودية.</p>
+            </div>
+            <div class="faq-item">
+                <h3>هل المعدات جديدة أم مستعملة؟</h3>
+                <p>نوفر معدات جديدة ومستعملة حسب رغبة العميل.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-info" id="contact-info">
+        <h2>معلومات التواصل</h2>
+        <div class="contact-details">
+            <div><strong>الهاتف:</strong> <a href="tel:+966500000000">+966 50 000 0000</a></div>
+            <div><strong>البريد الإلكتروني:</strong> <a href="mailto:info@goldenopportunity.sa">info@goldenopportunity.sa</a></div>
+            <div><strong>العنوان:</strong> الرياض، المملكة العربية السعودية</div>
+        </div>
+    </section>
+    <section class="contact" id="contact-section" style="display:none;">
+        <h2>تواصل معنا</h2>
+        <form id="contact-form">
+            <input type="hidden" id="product-name" name="product">
+            <label for="name">اسمك:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">البريد الإلكتروني:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="message">رسالتك:</label>
+            <textarea id="message" name="message" required></textarea>
+            <button type="submit" class="cta-btn">إرسال</button>
+        </form>
+        <button onclick="hideContact()" class="close-btn">إغلاق</button>
+    </section>
+    <footer>
+        <p>&copy; 2026 الفرصة الذهبية. جميع الحقوق محفوظة.</p>
+    </footer>
+    <script src="script.js"></script>
+    <script>
+    // Navbar menu toggle for mobile
+    const menuBtn = document.getElementById('menu-btn');
+    const navLinks = document.getElementById('nav-links');
+    menuBtn.addEventListener('click', function() {
+        navLinks.classList.toggle('nav-active');
+        menuBtn.classList.toggle('open');
+    });
+
+    // Smooth scroll for navbar links
+    document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', function(e) {
+            const href = this.getAttribute('href');
+            if (href.startsWith('#')) {
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) {
+                    const yOffset = -25;
+                    const y = target.getBoundingClientRect().top + window.pageYOffset + yOffset;
+                    window.scrollTo({ top: y, behavior: 'smooth' });
+                    // Close menu on mobile after click
+                    navLinks.classList.remove('nav-active');
+                    menuBtn.classList.remove('open');
+                }
+            }
+        });
+    });
+    </script>
+</body>
+</html>
